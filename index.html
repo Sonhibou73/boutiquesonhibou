@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique en ligne - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========= HEADER ========= -->
+    <header>
+        <div class="logo">MA BOUTIQUE</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#products">Produits</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Menu burger pour mobile -->
+        <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- ========= HERO SECTION ========= -->
+    <section id="hero" class="hero">
+        <h1>Bienvenue dans notre boutique</h1>
+        <p>Découvrez nos produits tendance et profitez d'offres exclusives.</p>
+        <button class="cta">Voir les produits</button>
+    </section>
+
+    <!-- ========= PRODUCTS SECTION ========= -->
+    <section id="products" class="products">
+        <h2>Nos produits</h2>
+
+        <div class="product-grid">
+
+            <!-- Carte produit 1 -->
+            <div class="product-card">
+                <img src="images/img1.jpg" alt="Produit 1">
+                <h3>Produit 1</h3>
+                <p>Description courte du produit. Très qualitatif.</p>
+                <button>Acheter maintenant</button>
+            </div>
+
+            <!-- Carte produit 2 -->
+            <div class="product-card">
+                <img src="images/img2.jpg" alt="Produit 2">
+                <h3>Produit 2</h3>
+                <p>Description courte du produit. Très utile.</p>
+                <button>Acheter maintenant</button>
+            </div>
+
+            <!-- Carte produit 3 -->
+            <div class="product-card">
+                <img src="images/img3.jpg" alt="Produit 3">
+                <h3>Produit 3</h3>
+                <p>Description courte du produit. Bestseller.</p>
+                <button>Acheter maintenant</button>
+            </div>
+
+            <!-- Carte produit 4 -->
+            <div class="product-card">
+                <img src="images/img4.jpg" alt="Produit 4">
+                <h3>Produit 4</h3>
+                <p>Description courte du produit. Haute qualité.</p>
+                <button>Acheter maintenant</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========= FOOTER ========= -->
+    <footer id="footer">
+        <p>&copy; 2025 - MaBoutique • Tous droits réservés</p>
+    </footer>
+
+<script>
+    // Script menu burger
+    const burger = document.getElementById('burger');
+    const nav = document.querySelector('.nav ul');
+
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('open');
+    });
+</script>
+
+</body>
+</html>
